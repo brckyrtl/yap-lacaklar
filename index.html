@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapılacaklar Listesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Yapılacaklar Listesi</h1>
+
+    <form id="form">
+      <input id="girdi" type="text" placeholder="Yeni görev yaz..." aria-label="Yeni görev" maxlength="120" required>
+      <button type="submit">Ekle</button>
+    </form>
+
+    <ul id="liste"></ul>
+
+    <div class="alt">
+      <span id="sayac"></span>
+      <button id="temizle" type="button">Tamamlananları sil</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
